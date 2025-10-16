@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analytics Agent Input</title>
+</head>
+<body>
+    <h1>Upload Data and Ask a Question</h1>
+    <form action="https://hook.eu2.make.com/13qh8fhkux3j567ds9jcv14ox54g9rib" method="POST" enctype="multipart/form-data">
+        
+        <label for="csv_file">Upload CSV File:</label><br>
+        <input type="file" id="csv_file" name="csv_file" accept=".csv" required><br><br>
+        
+        <label for="user_query">Your Analytics Query:</label><br>
+        <textarea id="user_query" name="user_query" rows="4" cols="50" required></textarea><br><br>
+        
+        <input type="submit" value="Analyze Data">
+    </form>
+</body>
+</html>
